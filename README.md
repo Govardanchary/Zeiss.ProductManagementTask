@@ -178,8 +178,8 @@ The project uses xUnit as the unit testing framework and Moq for mocking reposit
 The unit tests cover product creation, input validations, stock operations, product retrieval, updating, and deletion.
 
 **Current test execution result:**
-- Total tests: 17
-- Passed: 17
+- Total tests: 16
+- Passed: 16
 - Failed: 0
 - Skipped: 0
 
